@@ -1,0 +1,1 @@
+const a=document.querySelector('.alert');function s(){a.style.left='40px';setTimeout(()=>a.style.left='-700px',4000)}setInterval(s,7000);s();
